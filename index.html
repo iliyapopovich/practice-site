@@ -1,11 +1,56 @@
 <!DOCTYPE html>
-<html lang="en-ru">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Визитка</title>
 </head>
 <body>
-    
+    <header id="top">
+        <nav aria-label="Навигация между страницами">
+            <b>
+                Главная
+                <a href="about.html">Обо мне</a>
+                <a href="contacts.html">Контакты</a>
+            </b>
+        </nav>
+        <h1>Добро пожаловать на мой сайт-визитку!</h1>
+        <aside aria-label="Краткая информация об авторе">Я - Попов Илья, начинающий программист, который только учится веб-разработке. Подробнее написано на странице <a href="about.html">Обо мне</a></aside>
+    </header>
+    <main>
+        <section>
+            <h2>Мои пробные работы</h2>
+            <ul type="none">
+                <li>
+                    <article>
+                        <figure>
+                            <a href="works/video/page.html" target="_blank"><img src = "images/video.png" width="540" height="300" alt="Сайт для просмотра видео"></a>
+                            <figcaption><a href="works/video/page.html" target="_blank">Просмотр видео</a></figcaption>
+                        </figure>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <figure>
+                            <a href="works/design/site.html" target="_blank"><img src = "images/design.png" width="540" height="300" alt="Сайт для проверки работы с дизайном"></a>
+                            <figcaption><a href="works/design/site.html" target="_blank">Оформление</a></figcaption>
+                        </figure>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <figure>
+                            <a href="index.html"><img src = "images/sitecard.png" width="540" height="300" alt="Сайт-визитка (данный сайт)"></a>
+                            <figcaption><a href="index.html">Сайт-визитка</a></figcaption>
+                        </figure>
+                    </article>
+                </li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <a href="#top">Наверх</a>
+        <p><i>Данный сайт служит "полигоном" для проверки навыков и не претендует на звание эталона. <br>Материалы, используемые на страницах, являются личными, не считая гугл карты, на которую авторские права не распространяются из-за метода использования.</i></p>
+    </footer>
 </body>
 </html>

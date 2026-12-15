@@ -1,0 +1,10 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+  }
+
+body {
+    color:rgb(255, 251, 246);
+    background:#111111
+}
